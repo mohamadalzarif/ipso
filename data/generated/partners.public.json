@@ -1,0 +1,74 @@
+[
+  {
+    "id": "auc-egypt-new-cairo",
+    "institutionName": "The American University in Cairo",
+    "partnerType": "Exchange",
+    "affiliationType": "Bilateral",
+    "region": "MENA",
+    "country": "Egypt",
+    "stateProvince": null,
+    "city": "New Cairo",
+    "latitude": 30.0186,
+    "longitude": 31.4997,
+    "studentLevel": [
+      "Undergraduate"
+    ],
+    "terms": [
+      "Fall",
+      "Spring"
+    ],
+    "agreementScope": [
+      "University-wide"
+    ],
+    "academicAreas": [],
+    "universityWebsite": "https://www.aucegypt.edu/",
+    "programPage": null,
+    "housingRequirement": null,
+    "creditRequirement": null,
+    "englishWaiver": null,
+    "agreementStart": null,
+    "agreementEnd": null,
+    "agreementStatus": "Active",
+    "publicNotes": "Verify availability with IPSO before applying.",
+    "sourceSheet": "Sample",
+    "sourceRow": 1,
+    "isStudentVisible": true,
+    "dataQualityFlags": []
+  },
+  {
+    "id": "sciences-po-paris",
+    "institutionName": "Sciences Po",
+    "partnerType": "Exchange",
+    "affiliationType": "Bilateral",
+    "region": "Europe",
+    "country": "France",
+    "stateProvince": null,
+    "city": "Paris",
+    "latitude": 48.8546,
+    "longitude": 2.3405,
+    "studentLevel": [
+      "Undergraduate"
+    ],
+    "terms": [
+      "Fall",
+      "Spring"
+    ],
+    "agreementScope": [
+      "University-wide"
+    ],
+    "academicAreas": [],
+    "universityWebsite": "https://www.sciencespo.fr/",
+    "programPage": null,
+    "housingRequirement": null,
+    "creditRequirement": null,
+    "englishWaiver": null,
+    "agreementStart": null,
+    "agreementEnd": null,
+    "agreementStatus": "Active",
+    "publicNotes": "Verify availability with IPSO before applying.",
+    "sourceSheet": "Sample",
+    "sourceRow": 2,
+    "isStudentVisible": true,
+    "dataQualityFlags": []
+  }
+]
