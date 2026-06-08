@@ -1,0 +1,12 @@
+node_modules/
+.next/
+out/
+.env*.local
+.env
+*.xlsx
+*.xls
+*.xlsm
+data/raw/
+data/private/
+!data/geocodes.csv
+!data/generated/*.json
